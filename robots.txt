@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chea6688-cpu.github.io/sitemap.xml
